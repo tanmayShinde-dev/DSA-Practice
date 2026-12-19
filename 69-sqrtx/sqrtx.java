@@ -7,9 +7,9 @@ class Solution {
 
         while(low<=high){
             int mid =low+(high-low)/2;
-            long square = (long)mid*mid;
+            long square = (long)mid*(long)mid;
             
-            if(square<=x){                       //1,2,3,4,5,6,7,8,9                
+            if(square<=x){                       //1,2,3,4,5,6,7,8,9               
                 ans=mid;
                 low=mid+1;
             }
