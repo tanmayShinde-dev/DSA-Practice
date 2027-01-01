@@ -9,10 +9,6 @@ class Solution {
             weightTotal = weightTotal + weights[i];
         }
 
-        if(days==1){
-            return weightTotal;
-        }
-
         int low = max;
         int high = weightTotal;
         int leastAns  = 0;
